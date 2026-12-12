@@ -1,0 +1,36 @@
+.wcwa-otp-box {
+    margin: 14px 0;
+    padding: 14px 16px;
+    border: 1px solid #cce5d6;
+    border-radius: 10px;
+    background: #f4fbf7;
+}
+
+.wcwa-otp-title {
+    margin: 0 0 8px !important;
+    font-weight: 600;
+    font-size: 14px;
+    color: #0f5132;
+}
+
+.wcwa-otp-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.wcwa-otp-phone {
+    width: 170px;
+    padding: 6px 10px;
+}
+
+.wcwa-otp-input {
+    width: 120px;
+    padding: 6px 10px;
+}
+
+.wcwa-otp-status {
+    font-size: 13px;
+    font-weight: 500;
+}
